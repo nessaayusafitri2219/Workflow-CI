@@ -5,6 +5,10 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 import mlflow
 import mlflow.sklearn
+import os
+
+# Set MLflow user
+os.environ["MLFLOW_TRACKING_USERNAME"] = "nessaayu_y0hs"
 
 # Load data
 train_data = pd.read_csv("iris_train_preprocessed.csv")
